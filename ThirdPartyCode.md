@@ -2,7 +2,7 @@ There are 2 libraries used by CocoaHTTPServer.
 
 - All networking code relies on GCDAsyncSocket. This is part of the [CocoaAsyncSocket Project](https://github.com/robbiehanson/CocoaAsyncSocket). This project is under public domain.
 
-- The logging framework used is [CocoaLumbjack](https://github.com/robbiehanson/CocoaLumberjack), which is fast and flexible, and also written using GCD. This project is also under a BSD license.
+- The logging framework used is [CocoaLumberjack](https://github.com/robbiehanson/CocoaLumberjack), which is fast and flexible, and also written using GCD. This project is also under a BSD license.
 
 **Special Thanks**
 
