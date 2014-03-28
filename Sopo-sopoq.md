@@ -1,0 +1,1 @@
+/*jslint browser: true, couch: true, devel: true, node: true, rhino: true, passfail: true, ass: true, bitwise: true, closure: true, continue: true, debug: true, eqeq: true, evil: true, forin: true, newcap: true, nomen: true, plusplus: true, regexp: true, unparam: true, sloppy: true, stupid: true, sub: true, todo: true, vars: true, white: true, maxerr: 1, maxlen: 3 */
