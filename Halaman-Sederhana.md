@@ -1,4 +1,5 @@
-<!DOCTYPE html PUBLIC<html>
+<!DOCTYPE html PUBLIC>
+<html>
 <!-- created 2010-01-01 -->
 <head>
 <title>Halaman sederhana</title>
