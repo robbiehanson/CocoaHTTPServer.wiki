@@ -6,4 +6,4 @@ There are 2 libraries used by CocoaHTTPServer.
 
 **Special Thanks**
 
-This code was originally influenced by Apple's CocoaHTTPServer sample code. Since then, countless developers have offered bug fixes, enhancements, suggestions, and encouragement. This project is truly the result of the open source community.
+This code was originally influenced by Apple's [CocoaHTTPServer sample code](https://developer.apple.com/legacy/library/samplecode/CocoaHTTPServer/Introduction/Intro.html). Since then, countless developers have offered bug fixes, enhancements, suggestions, and encouragement. This project is truly the result of the open source community.
